@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "texttoquant": {
+      "url": "https://www.texttoquant.com/api/mcp"
+    }
+  }
+}
