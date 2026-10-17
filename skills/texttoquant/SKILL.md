@@ -29,6 +29,6 @@ Price-action blocks (Trend Up, Trend Down, Quiet Range, Volatile Chop) → `get_
 Author in JavaScript or Python (`validate_*` → `preview_*` → `save_*`), Pine Script (`validate_indicator` → `preview_indicator` → `save_pine_indicator`), or upload CSV. Names from `list_indicators` go in `parse_strategy.customIndicatorHints` and `run_backtest.savedIndicatorMapping`, with explicit start and end dates.
 
 ## Portfolios and market
-`parse_portfolio` → `run_portfolio` → `get_portfolio` → `show_portfolio` for shared-capital multi-asset books. `scan_market`, `market_regime`, `market_sectors`, `token_stats` for the crypto screener.
+`parse_portfolio` → `run_portfolio` → `get_portfolio` → `show_portfolio` for shared-capital multi-asset books. `scan_market`, `market_regime`, `market_sectors`, `token_stats` for the crypto screener. `get_open_interest` (with `get_candles`, or `withPrice`) reads positioning: price up with open interest up is new longs, price up with open interest down is short covering; use 1d for long history.
 
 Research and education only: nothing is traded and nothing is bought through these tools.
